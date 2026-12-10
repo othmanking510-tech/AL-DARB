@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "الدرب",
+    "slug": "darb",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.darb.app"
+    },
+    "android": {
+      "package": "com.darb.app"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sharing",
+      "expo-video"
+    ]
+  }
+}
